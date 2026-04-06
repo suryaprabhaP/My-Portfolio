@@ -1,0 +1,6 @@
+error: pathspec 'Add' did not match any file(s) known to git
+error: pathspec 'professional' did not match any file(s) known to git
+error: pathspec 'portfolio' did not match any file(s) known to git
+error: pathspec 'based' did not match any file(s) known to git
+error: pathspec 'on' did not match any file(s) known to git
+error: pathspec 'resume\ ' did not match any file(s) known to git
