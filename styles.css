@@ -404,6 +404,21 @@ body {
     font-weight: 500;
 }
 
+.profile-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--accent-primary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.profile-link:hover {
+    color: var(--accent-secondary);
+    transform: translateY(-1px);
+}
+
 .cert-list {
     list-style: none;
 }
@@ -489,6 +504,9 @@ body {
 .project-features {
     list-style: none;
     margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
 }
 
 .project-features li {
